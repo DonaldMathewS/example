@@ -14,6 +14,7 @@ def memberDetails():
         "email":"james2gmail.com"
     },{ "id":2,
         "name":"donld",
-        "email":"donald2gmail.com"}]
+        "email":"donald2gmail.com",
+        "phone":"1234567890"}]
     return mock_data
     
